@@ -1,10 +1,8 @@
 Welcome to the Eventfuls wiki!
 
-# Eventfuls Design Documents
+# ****# Eventfuls Design Documents****
 
-***
-
-[Eventfuls Live](https://eventfuls.herokuapp.com/#/)
+## [Eventfuls Live](https://eventfuls.herokuapp.com/#/)
 
 * MVP List
 * Database Schema
